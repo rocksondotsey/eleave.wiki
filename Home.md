@@ -11,7 +11,7 @@ Welcome to the Eleave wiki!
    2. Billing system integration
 * **Admin Console**
    1. Department creation 
-   2. User creation ==> User Groups: Admin, Manager, Supervisor, User
+   2. User creation ==> (User Groups: Admin, Manager, Supervisor, User)
    3. Role/Privilege 
    4. Account management
 
