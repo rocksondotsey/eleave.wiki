@@ -16,11 +16,11 @@ Welcome to the Eleave wiki!
    4. Account management
 
 _Types of Leaves_
-_1. Annual_
-_2. Medical _
-_3. Maternity_
-_4. Casual_
-_5. Forced_
+   1. Annual
+   2. Medical 
+   3. Maternity
+   4. Casual
+   5. Forced
 
 * **Reports**
 
