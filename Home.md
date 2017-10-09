@@ -6,7 +6,21 @@ Welcome to the Eleave wiki!
 * User console
 
 ## Backend
-* Sign up
+* **Sign up**
    1. Company registration credentials
    2. Billing system integration
+* **Admin Console**
+   1. Department creation 
+   2. User creation ==> User Groups: Admin, Manager, Supervisor, User
+   3. Role/Privilege 
+   4. Account management
+
+_Types of Leaves_
+_1. Annual_
+_2. Medical _
+_3. Maternity_
+_4. Casual_
+_5. Forced_
+
+## Reports
 
