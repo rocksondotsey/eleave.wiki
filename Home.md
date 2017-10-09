@@ -26,3 +26,9 @@ _Types of Leaves_
   1. Department: Staff list, Accumulated leave days, Approved leave, Leaves pending approval, Leaves rejected
   2. User Report: Accumulated leave days to date, Spent leave, Previous years' outstanding leave, This years leave entitlement
   3. HR Report: All above + User leave encashment, Total leave encashment
+
+* **User Console**
+  1. View profile
+  2. Edit profile (Contact, email, address)
+  3. Reset/change password
+  4. View user reports
