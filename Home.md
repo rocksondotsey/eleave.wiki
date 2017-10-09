@@ -23,4 +23,4 @@ _Types of Leaves_
    5. Forced
 
 * **Reports**
-
+  1. Department: Staff list, Accumulated leave days, Approved leave, Leaves pending approval
