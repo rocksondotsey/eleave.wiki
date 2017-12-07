@@ -10,9 +10,31 @@ Welcome to the Eleave wiki!
    1. Company registration credentials
    2. Billing system integration
 * **Admin Console**    ========> Rockson
-   1. Department creation 
+   1. Department creation
+      Fields in department table
+       id
+       dept_name
+       created_date
+
+     
    2. User creation ==> (User Groups: Admin, Manager, Supervisor, User)
+      Fields in user table
+       id
+       staff_id
+       first_name
+       last_name
+       other_names
+       date_of_birth
+       gender
+       phone_number
+       email
+       address
+       ug_id foregn key from usergroup table
+
    3. Role/Privilege 
+      Fields in usergroup table
+       id
+       group_name
    4. Account management
 
 _Types of Leaves_
