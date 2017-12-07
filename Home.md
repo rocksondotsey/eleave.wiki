@@ -12,9 +12,9 @@ Welcome to the Eleave wiki!
 * **Admin Console**    ========> Rockson
    1. Department creation
      a.Fields in department table
-       id
-       dept_name
-       created_date
+       1. id
+       2. dept_name
+       3. created_date
 
      
    2. User creation ==> (User Groups: Admin, Manager, Supervisor, User)
